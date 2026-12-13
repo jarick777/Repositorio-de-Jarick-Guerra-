@@ -26,3 +26,4 @@ Para realizar estas comprobaciones se utilizan estructuras condicionales `if` y 
 Finalmente, el programa verifica si el usuario ha adivinado todas las letras de la palabra secreta. En caso de lograrlo, muestra el mensaje **«¡Ganaste!»** y utiliza `break` para finalizar el bucle. Por otro lado, si los intentos se agotan antes de completar la palabra, muestra el mensaje **«¡Perdiste!»** y termina el juego.
 
 De esta manera, el software cuenta con dos posibles resultados: ganar al descubrir la palabra secreta o perder al quedarse sin intentos disponibles.
+VIDEO EXPLICATIVO: https://drive.google.com/file/d/12OGtxV8BpxAxjQP29WJ352H1w2zD54nO/view?usp=sharing
