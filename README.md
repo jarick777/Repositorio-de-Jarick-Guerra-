@@ -2,7 +2,9 @@
 
 **Integrante:** Jarick Guerra  
 **Fecha:** 13 de diciembre de 2026
+
 VIDEO EXPLICATIVO: https://drive.google.com/file/d/12OGtxV8BpxAxjQP29WJ352H1w2zD54nO/view?usp=sharing
+
 ### Introducción
 
 En este apartado se detallan los objetivos, la estructura y las funcionalidades del software seleccionado para el proyecto: el Juego del Ahorcado.
